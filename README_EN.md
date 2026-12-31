@@ -2,7 +2,7 @@
 
 [中文](README.md)
 
-A WorkBuddy skill for decoding social science journal articles with a 14-code scheme. It returns page-located verbatim quotes with Chinese summaries, plus reader-side critical reading inferences.
+Build upon "How to Read Journal Articles in the Social Sciences: A Very Practical Guide for Students".A skill for decoding social science journal articles with a 14-code scheme. It returns page-located verbatim quotes with Chinese summaries, plus reader-side critical reading inferences.
 
 ## Structure
 
